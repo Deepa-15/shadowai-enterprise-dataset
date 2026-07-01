@@ -1,10 +1,13 @@
 # ShadowAI-Enterprise Dataset
 
+### A Privacy-Preserving Synthetic Enterprise Dataset for Shadow AI Detection and Digital Forensics
+
 ## Overview
 
 Employees at virtually every organisation routinely paste source code, customer data, financial documents, and internal strategies into public large language models (LLMs) — without IT visibility. When an incident is eventually traced back to an AI service, investigators have no established forensic methodology for reconstructing *who* sent *what* to *which* service, *when*, and with what *intent*.
 
-**ShadowAI-Enterprise** is the first open, labeled synthetic benchmark dataset designed specifically for this problem. It simulates a realistic 500-employee enterprise over 30 days and includes:
+This dataset is designed to support research into forensic attribution of Shadow AI usage using enterprise network metadata. It simulates a realistic 500-employee enterprise over 30 days and includes:
+
 
 - **191,370** network sessions generated from behaviorally-varied employee profiles
 - **43** injected Shadow AI violation events across **7 distinct attack scenarios**
@@ -247,33 +250,83 @@ pip install -r requirements.txt
 
 ### Generate the dataset
 
-Run each generator in order. Outputs land in `outputs/`.
+`main.py` is the single entry point that runs all three stages in order.
 
 ```bash
-# Stage 1: Generate 500 employee profiles
-python generators/employee_generator.py
-
-# Stage 2: Generate 191,370 network sessions
-python generators/session_generator.py
-
-# Stage 3: Inject violations and produce all five output files
-python generators/violation_generator.py
+# Full pipeline — runs all three stages (recommended)
+python main.py
 ```
 
-All runs are deterministic at `SEED = 42`. Re-running produces identical output.
+You can also run individual stages if you need to re-run only part of the pipeline:
 
-**Expected outputs after all three stages:**
+```bash
+python main.py --stage 1    # employees only
+python main.py --stage 2    # sessions only  (requires employees.csv)
+python main.py --stage 3    # violations only (requires enterprise_sessions.csv)
+```
+
+Stages 2 and 3 will exit with a clear error message if their required input files are missing, rather than failing silently.
+
+All runs are deterministic at `SEED = 42`. Re-running with unchanged `config/` files produces identical output.
+
+**Expected outputs after a full run:**
 
 ```
 outputs/
-├── employees.csv                   (~71 KB)
-├── enterprise_sessions.csv         (~38 MB)
-├── detector_view.csv               (~35 MB)
-├── investigator_view.csv           (~16 KB, 43 rows — violation sessions only)
-├── ground_truth.csv                (~41 MB)
-├── employee_statistics.json
-├── session_statistics.json
-└── statistics.json
+├── employees.csv                   (~71 KB)    500 employee profiles
+├── enterprise_sessions.csv         (~38 MB)    191,370 sessions, all columns
+├── detector_view.csv               (~35 MB)    content-free — Isolation Forest input
+├── investigator_view.csv           (~16 KB)    43 rows — flagged sessions only
+├── ground_truth.csv                (~41 MB)    labels — evaluation only
+├── employee_statistics.json                    generation summary
+├── session_statistics.json                     session-level summary
+├── statistics.json                             violation-level summary
+└── integrity_report.json                       cross-file row-count verification
+```
+
+**Console output (full pipeline)**
+
+```
+======================================================================
+  ShadowAI-Enterprise Dataset Generator
+======================================================================
+  Base directory : D:\shadow_ai_dataset
+  Outputs        : D:\shadow_ai_dataset\outputs
+
+======================================================================
+  STAGE 1 — Employee Generation
+======================================================================
+  ...
+  Stage 1 completed in 3.2s
+  ✓  employees.csv
+
+======================================================================
+  STAGE 2 — Session Generation
+======================================================================
+  ...
+  Stage 2 completed in 47.8s
+  ✓  enterprise_sessions.csv
+
+======================================================================
+  STAGE 3 — Violation Injection
+======================================================================
+  ...
+  Stage 3 completed in 112.4s
+  ✓  detector_view.csv
+  ✓  investigator_view.csv
+  ✓  ground_truth.csv
+
+======================================================================
+  ALL STAGES COMPLETED
+======================================================================
+  Total time : 163.4s
+
+  Output files
+  ✓  employees.csv                                  0.1 MB
+  ✓  enterprise_sessions.csv                       38.0 MB
+  ✓  detector_view.csv                             34.8 MB
+  ✓  investigator_view.csv                          0.0 MB
+  ✓  ground_truth.csv                             41.2 MB
 ```
 
 ### Downstream pipeline
@@ -293,16 +346,6 @@ Stage 9  Evaluation                     ground_truth.csv → precision / recall 
 ```
 
 Stages 2–9 consume only `detector_view.csv` until a session is flagged, at which point `investigator_view.csv` is opened for that session only. `ground_truth.csv` is read exclusively by Stage 9.
-
----
-
-## Research Context
-
-**Paper title:** *Forensic Attribution Methodology for Shadow AI Data Exfiltration: Detection, Behavioral Profiling, and Incident Reconstruction from Network Artifacts*
-
-**Target venues:** DFRWS, IEEE S&P Workshops, ACM CCS Insider Threat Workshop
-
-**Novelty claim:** Existing DLP tools operate at content level in real time. This work presents the first open forensic methodology for *post-hoc attribution* from network artifacts alone — without content access — framed for legal admissibility. The behavioral inference model, JA4-archetype taxonomy, and intent classification layer are novel contributions. The ShadowAI-Enterprise dataset is the first labeled benchmark for this specific detection task.
 
 ---
 
@@ -326,21 +369,15 @@ All three generators are deterministic given the same seed and config files. The
 **Deepa Gadamsetty** — Research Intern, Shadow AI Forensics Project
 **Gurleen Kaur** — Research Intern, Shadow AI Forensics Project
 
-Information Security and Forensics Research (ISFCR) Lab
+Information Security and Forensics and Cyber Resilience (ISFCR) Lab
 Department of Computer Science and Engineering
 PES University, Bengaluru
 
 *Internship Guide:* Dr. Sapna VM
 
-## Authors
-
-Shadow AI Forensics Internship Project
-y-PES1UG23CS211
-r-PES1UG23CS224
-
-
 ---
 
 ## License
 
+This project is currently intended for academic and educational purposes.
 The dataset is entirely synthetic. No real employee data, network traffic, or enterprise systems were used in its generation.
