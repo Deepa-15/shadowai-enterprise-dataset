@@ -366,7 +366,7 @@ All three generators are deterministic given the same seed and config files. The
 
 ## Authors
 
-**Deepa Gadamsetty** — Research Intern, Shadow AI Forensics Project
+**Deepa Gadamsetty** — Research Intern, Shadow AI Forensics Project, 
 **Gurleen Kaur** — Research Intern, Shadow AI Forensics Project
 
 Information Security and Forensics and Cyber Resilience (ISFCR) Lab
