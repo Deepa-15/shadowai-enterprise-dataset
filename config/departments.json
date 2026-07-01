@@ -1,0 +1,56 @@
+{
+  "Engineering": {
+    "weight": 0.35,
+    "roles": ["Backend Engineer", "Frontend Engineer", "Full Stack Engineer", "ML Engineer", "DevOps Engineer", "QA Engineer"],
+    "work_hours": {"start": 9, "end": 18},
+    "ai_affinity": {"min": 0.45, "max": 0.75},
+    "sessions_per_day": {"min": 18, "max": 26},
+    "upload_kb": {"min": 180, "max": 350},
+    "browsers": ["Chrome", "Edge", "Firefox"]
+  },
+  "HR": {
+    "weight": 0.10,
+    "roles": ["HR Executive", "Recruiter", "HR Manager"],
+    "work_hours": {"start": 9, "end": 18},
+    "ai_affinity": {"min": 0.08, "max": 0.22},
+    "sessions_per_day": {"min": 8, "max": 15},
+    "upload_kb": {"min": 40, "max": 100},
+    "browsers": ["Edge", "Chrome"]
+  },
+  "Finance": {
+    "weight": 0.12,
+    "roles": ["Financial Analyst", "Accountant", "Finance Manager"],
+    "work_hours": {"start": 9, "end": 18},
+    "ai_affinity": {"min": 0.05, "max": 0.18},
+    "sessions_per_day": {"min": 10, "max": 18},
+    "upload_kb": {"min": 60, "max": 130},
+    "browsers": ["Edge"]
+  },
+  "Legal": {
+    "weight": 0.08,
+    "roles": ["Legal Counsel", "Compliance Officer"],
+    "work_hours": {"start": 9, "end": 18},
+    "ai_affinity": {"min": 0.03, "max": 0.10},
+    "sessions_per_day": {"min": 8, "max": 14},
+    "upload_kb": {"min": 30, "max": 80},
+    "browsers": ["Edge"]
+  },
+  "Marketing": {
+    "weight": 0.18,
+    "roles": ["Content Writer", "Marketing Analyst", "SEO Specialist", "Brand Manager"],
+    "work_hours": {"start": 9, "end": 18},
+    "ai_affinity": {"min": 0.30, "max": 0.60},
+    "sessions_per_day": {"min": 15, "max": 24},
+    "upload_kb": {"min": 80, "max": 180},
+    "browsers": ["Chrome"]
+  },
+  "Sales": {
+    "weight": 0.17,
+    "roles": ["Sales Executive", "Account Manager", "Business Development Executive"],
+    "work_hours": {"start": 9, "end": 18},
+    "ai_affinity": {"min": 0.20, "max": 0.45},
+    "sessions_per_day": {"min": 12, "max": 20},
+    "upload_kb": {"min": 70, "max": 150},
+    "browsers": ["Chrome", "Edge"]
+  }
+}

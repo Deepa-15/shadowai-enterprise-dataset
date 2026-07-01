@@ -1,0 +1,69 @@
+{
+  "browser_selection_weights": {
+    "Browser_Chrome": 0.55,
+    "Browser_Edge": 0.30,
+    "Browser_Firefox": 0.15
+  },
+  "sdk_selection_weights": {
+    "SDK_OpenAI": 0.50,
+    "SDK_Python": 0.35,
+    "SDK_Curl": 0.15
+  },
+
+  "archetypes": {
+    "Browser_Chrome": {
+      "client_type": "Browser",
+      "tls_versions": {"TLS1.3": 0.90, "TLS1.2": 0.10},
+      "session_duration_sec": {"min": 60, "max": 900},
+      "requests_per_session": {"min": 8, "max": 80},
+      "dns_queries": {"min": 1, "max": 4},
+      "upload_download_ratio": {"min": 0.05, "max": 0.45},
+      "ja4_prefix": "Browser_Chrome"
+    },
+    "Browser_Edge": {
+      "client_type": "Browser",
+      "tls_versions": {"TLS1.3": 0.92, "TLS1.2": 0.08},
+      "session_duration_sec": {"min": 60, "max": 850},
+      "requests_per_session": {"min": 8, "max": 70},
+      "dns_queries": {"min": 1, "max": 4},
+      "upload_download_ratio": {"min": 0.05, "max": 0.40},
+      "ja4_prefix": "Browser_Edge"
+    },
+    "Browser_Firefox": {
+      "client_type": "Browser",
+      "tls_versions": {"TLS1.3": 0.88, "TLS1.2": 0.12},
+      "session_duration_sec": {"min": 70, "max": 950},
+      "requests_per_session": {"min": 10, "max": 90},
+      "dns_queries": {"min": 1, "max": 5},
+      "upload_download_ratio": {"min": 0.05, "max": 0.45},
+      "ja4_prefix": "Browser_Firefox"
+    },
+    "SDK_OpenAI": {
+      "client_type": "SDK",
+      "tls_versions": {"TLS1.3": 0.95, "TLS1.2": 0.05},
+      "session_duration_sec": {"min": 5, "max": 180},
+      "requests_per_session": {"min": 1, "max": 12},
+      "dns_queries": {"min": 1, "max": 2},
+      "upload_download_ratio": {"min": 0.30, "max": 0.95},
+      "ja4_prefix": "SDK_OpenAI"
+    },
+    "SDK_Python": {
+      "client_type": "SDK",
+      "tls_versions": {"TLS1.3": 0.95, "TLS1.2": 0.05},
+      "session_duration_sec": {"min": 5, "max": 150},
+      "requests_per_session": {"min": 1, "max": 10},
+      "dns_queries": {"min": 1, "max": 2},
+      "upload_download_ratio": {"min": 0.40, "max": 1.00},
+      "ja4_prefix": "SDK_Python"
+    },
+    "SDK_Curl": {
+      "client_type": "SDK",
+      "tls_versions": {"TLS1.3": 0.92, "TLS1.2": 0.08},
+      "session_duration_sec": {"min": 2, "max": 90},
+      "requests_per_session": {"min": 1, "max": 5},
+      "dns_queries": {"min": 1, "max": 2},
+      "upload_download_ratio": {"min": 0.40, "max": 1.00},
+      "ja4_prefix": "SDK_Curl"
+    }
+  }
+}

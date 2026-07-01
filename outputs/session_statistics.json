@@ -1,0 +1,15 @@
+{
+    "total_sessions": 191370,
+    "employees": 500,
+    "days": 30,
+    "average_sessions_per_employee": 382.74,
+    "ai_sessions": 79553,
+    "normal_sessions": 111817,
+    "after_hours_sessions": 15130,
+    "weekend_sessions": 3882,
+    "vpn_sessions": 162975,
+    "average_upload_kb": 351.86,
+    "average_download_kb": 1817.74,
+    "average_duration_sec": 448.51,
+    "average_requests": 40.38
+}

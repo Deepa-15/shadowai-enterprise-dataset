@@ -1,0 +1,86 @@
+# =============================================================
+# ShadowAI-Enterprise Dataset — .gitignore
+# =============================================================
+
+# -------------------------------------------------------------
+# Python bytecode and caches
+# -------------------------------------------------------------
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+
+# -------------------------------------------------------------
+# Virtual environments
+# -------------------------------------------------------------
+venv/
+.venv/
+env/
+.env/
+ENV/
+
+# -------------------------------------------------------------
+# Environment / secrets
+# -------------------------------------------------------------
+.env
+.env.*
+*.env
+secrets.json
+
+# -------------------------------------------------------------
+# IDE and editor files
+# -------------------------------------------------------------
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+
+# -------------------------------------------------------------
+# Generated outputs — large CSVs should not be committed.
+# Keep placeholder files so the outputs/ directory exists after
+# a fresh clone. Commit the small stats JSONs so the repo
+# documents what a completed run looks like.
+# -------------------------------------------------------------
+outputs/*.csv
+outputs/enterprise_sessions_enriched.csv
+!outputs/.gitkeep
+
+# Allow small stat files to be committed (< 5 KB each)
+!outputs/employee_statistics.json
+!outputs/session_statistics.json
+!outputs/statistics.json
+!outputs/integrity_report.json
+
+# -------------------------------------------------------------
+# Logs — auto-created at runtime. Keep the directory.
+# -------------------------------------------------------------
+logs/*.log
+logs/*.log.*
+!logs/.gitkeep
+
+# -------------------------------------------------------------
+# Jupyter notebooks (checkpoints)
+# -------------------------------------------------------------
+.ipynb_checkpoints/
+*.ipynb
+
+# -------------------------------------------------------------
+# Distribution / packaging
+# -------------------------------------------------------------
+dist/
+build/
+*.egg-info/
+*.egg
+MANIFEST
+
+# -------------------------------------------------------------
+# Test and coverage artifacts
+# -------------------------------------------------------------
+.pytest_cache/
+.coverage
+htmlcov/
+.tox/

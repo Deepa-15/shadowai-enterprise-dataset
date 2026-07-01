@@ -1,0 +1,12 @@
+# ShadowAI-Enterprise Dataset — Python Dependencies
+# Tested on Python 3.12 (minimum: Python 3.10)
+#
+# Install:
+#   pip install -r requirements.txt
+
+# Core data handling
+numpy>=2.0.0
+pandas>=2.2.0
+
+# Synthetic identity generation (employee names before PII-stripping)
+Faker>=37.0.0

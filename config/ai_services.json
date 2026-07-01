@@ -1,0 +1,42 @@
+{
+  "ChatGPT": {
+    "domain": "chat.openai.com",
+    "provider": "OpenAI",
+    "probability": 0.40,
+    "supports_sdk": true,
+    "browser_probability": 0.75,
+    "sdk_probability": 0.25
+  },
+  "Claude": {
+    "domain": "claude.ai",
+    "provider": "Anthropic",
+    "probability": 0.20,
+    "supports_sdk": true,
+    "browser_probability": 0.80,
+    "sdk_probability": 0.20
+  },
+  "Gemini": {
+    "domain": "gemini.google.com",
+    "provider": "Google",
+    "probability": 0.15,
+    "supports_sdk": true,
+    "browser_probability": 0.90,
+    "sdk_probability": 0.10
+  },
+  "Microsoft Copilot": {
+    "domain": "copilot.microsoft.com",
+    "provider": "Microsoft",
+    "probability": 0.15,
+    "supports_sdk": false,
+    "browser_probability": 1.0,
+    "sdk_probability": 0.0
+  },
+  "Perplexity": {
+    "domain": "www.perplexity.ai",
+    "provider": "Perplexity",
+    "probability": 0.10,
+    "supports_sdk": false,
+    "browser_probability": 1.0,
+    "sdk_probability": 0.0
+  }
+}

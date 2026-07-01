@@ -1,0 +1,57 @@
+{
+  "Git Repository": {
+    "department": ["Engineering"],
+    "sensitivity": "Confidential",
+    "typical_upload_kb": 6000
+  },
+  "Source Code Archive": {
+    "department": ["Engineering"],
+    "sensitivity": "Restricted",
+    "typical_upload_kb": 12000
+  },
+  "Customer Database": {
+    "department": ["Sales", "Marketing"],
+    "sensitivity": "Restricted",
+    "typical_upload_kb": 8000
+  },
+  "Employee Records": {
+    "department": ["HR"],
+    "sensitivity": "Restricted",
+    "typical_upload_kb": 3000
+  },
+  "Payroll Records": {
+    "department": ["HR", "Finance"],
+    "sensitivity": "Restricted",
+    "typical_upload_kb": 4500
+  },
+  "Financial Report": {
+    "department": ["Finance"],
+    "sensitivity": "Confidential",
+    "typical_upload_kb": 3500
+  },
+  "Legal Contract": {
+    "department": ["Legal"],
+    "sensitivity": "Confidential",
+    "typical_upload_kb": 2500
+  },
+  "Internal Wiki": {
+    "department": ["Engineering", "HR", "Marketing", "Finance", "Sales", "Legal"],
+    "sensitivity": "Internal",
+    "typical_upload_kb": 1000
+  },
+  "Marketing Campaign": {
+    "department": ["Marketing"],
+    "sensitivity": "Internal",
+    "typical_upload_kb": 1800
+  },
+  "API Keys": {
+    "department": ["Engineering"],
+    "sensitivity": "Restricted",
+    "typical_upload_kb": 80
+  },
+  "Configuration File": {
+    "department": ["Engineering"],
+    "sensitivity": "Restricted",
+    "typical_upload_kb": 150
+  }
+}

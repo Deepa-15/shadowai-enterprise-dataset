@@ -1,0 +1,45 @@
+{
+    "seed": 42,
+    "employees_generated": 500,
+    "departments": {
+        "Engineering": 160,
+        "Marketing": 93,
+        "Sales": 88,
+        "Finance": 68,
+        "HR": 51,
+        "Legal": 40
+    },
+    "browser_distribution": {
+        "Edge": 230,
+        "Chrome": 216,
+        "Firefox": 54
+    },
+    "seniority_distribution": {
+        "Junior": 239,
+        "Mid": 163,
+        "Senior": 98
+    },
+    "employment_type_distribution": {
+        "Full Time": 429,
+        "Contract": 40,
+        "Intern": 31
+    },
+    "behavior_profile_distribution": {
+        "Normal": 361,
+        "Heavy_AI": 83,
+        "Minimal_AI": 56
+    },
+    "operating_system_distribution": {
+        "Windows 11": 279,
+        "Windows 10": 168,
+        "Ubuntu 22.04": 53
+    },
+    "device_type_distribution": {
+        "Corporate Laptop": 388,
+        "Corporate Desktop": 112
+    },
+    "average_ai_affinity": 0.37,
+    "average_sessions_per_day": 17.53,
+    "average_upload_kb": 153.21,
+    "average_vpn_probability": 0.853
+}

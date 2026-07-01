@@ -1,0 +1,9 @@
+{
+    "generation_success": true,
+    "all_checks_passed": true,
+    "total_sessions": 191370,
+    "violation_sessions": 43,
+    "ground_truth_rows": 191370,
+    "detector_view_rows": 191370,
+    "investigator_view_rows": 43
+}

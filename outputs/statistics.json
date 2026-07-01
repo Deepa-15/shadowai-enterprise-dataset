@@ -1,0 +1,33 @@
+{
+    "total_sessions": 191370,
+    "violation_sessions": 43,
+    "normal_sessions": 191327,
+    "violation_percentage": 0.0225,
+    "violation_employees": 40,
+    "scenario_distribution": {
+        "SCN001": 3,
+        "SCN002": 5,
+        "SCN004": 2,
+        "SCN005": 13,
+        "SCN007": 6,
+        "SCN008": 5,
+        "SCN009": 9
+    },
+    "risk_distribution": {
+        "Critical": 16,
+        "High": 5,
+        "Medium": 22
+    },
+    "department_distribution": {
+        "Engineering": 20,
+        "Finance": 2,
+        "HR": 2,
+        "Legal": 5,
+        "Marketing": 11,
+        "Sales": 3
+    },
+    "multi_session_scenarios": 2,
+    "single_session_scenarios": 38,
+    "average_upload_kb": 5496.28,
+    "average_download_kb": 22564.01
+}
