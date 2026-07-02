@@ -1349,37 +1349,7 @@ The resulting datasets provide a benchmark for developing and evaluating future 
 
 ---
 
-# Author
 
-**Gurleen Kaur**
 
-Computer Science Engineering
 
-Shadow AI Research Project
 
----
-
-# Acknowledgements
-
-This project was developed as part of a cybersecurity research initiative exploring privacy-preserving detection of unauthorized enterprise AI usage.
-
-Special thanks to mentors, faculty members, and the open-source cybersecurity community whose research inspired the design of this dataset.
-
----
-
-# License
-
-This repository is intended for **academic and research purposes**.
-
-The generated datasets may be freely used for:
-
-- academic research,
-- benchmarking,
-- experimentation,
-- educational purposes,
-
-provided appropriate attribution is given.
-
-Commercial usage should follow the licensing terms specified by the project owner.
-
----
